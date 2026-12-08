@@ -12,6 +12,7 @@ env/
 build/
 dist/
 *.egg-info/
+Submissions/
 
 # Test / coverage caches
 .pytest_cache/
